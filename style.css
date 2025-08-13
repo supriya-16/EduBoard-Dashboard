@@ -1,0 +1,135 @@
+* {
+  margin: 0; padding: 0; box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6f8;
+}
+
+/* Sidebar */
+.sidebar {
+  background: #1e3a8a;
+  color: #fff;
+  width: 220px;
+  padding: 20px;
+}
+.sidebar .logo {
+  margin-bottom: 30px;
+}
+.sidebar ul {
+  list-style: none;
+}
+.sidebar ul li {
+  margin: 15px 0;
+}
+.sidebar ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+.sidebar ul li a i {
+  margin-right: 10px;
+}
+
+/* Main content */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.header .profile {
+  display: flex;
+  align-items: center;
+}
+.header .profile img {
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Table */
+.progress-section table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.progress-section th, .progress-section td {
+  padding: 10px;
+  text-align: left;
+}
+.progress {
+  background: #e5e7eb;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 10px;
+}
+.progress span {
+  display: block;
+  height: 100%;
+  background: #3b82f6;
+}
+
+/* Deadlines */
+.deadlines {
+  background: #fff;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 10px;
+}
+.deadlines .badge {
+  background: #1e3a8a;
+  color: #fff;
+  padding: 3px 8px;
+  border-radius: 5px;
+  margin-right: 10px;
+}
+
+/* Profile card */
+.profile-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+  }
+  .sidebar ul {
+    display: flex;
+  }
+  .sidebar ul li {
+    margin: 0 10px;
+  }
+}

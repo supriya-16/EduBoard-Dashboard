@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EduBoard – Student Dashboard</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+  <nav class="sidebar">
+    <h2 class="logo">EduBoard</h2>
+    <ul>
+      <li><a href="#"><i class="fa fa-home"></i> Dashboard</a></li>
+      <li><a href="#"><i class="fa fa-book"></i> Subjects</a></li>
+      <li><a href="#"><i class="fa fa-calendar-check"></i> Attendance</a></li>
+      <li><a href="#"><i class="fa fa-user"></i> Profile</a></li>
+      <li><a href="#"><i class="fa fa-cog"></i> Settings</a></li>
+    </ul>
+  </nav>
+
+  <div class="main">
+    <header class="header">
+      <div class="profile">
+        <img src="https://via.placeholder.com/40" alt="Student Avatar"/>
+        <span>John Doe</span>
+      </div>
+      <i class="fa fa-bell"></i>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <h3>GPA</h3>
+        <p>3.8</p>
+      </div>
+      <div class="card">
+        <h3>Attendance</h3>
+        <p>92%</p>
+      </div>
+      <div class="card">
+        <h3>Assignments Due</h3>
+        <p>4</p>
+      </div>
+      <div class="card">
+        <h3>Total Credits</h3>
+        <p>120</p>
+      </div>
+    </section>
+
+    <section class="progress-section">
+      <h2>Subject Progress</h2>
+      <table>
+        <tr>
+          <th>Subject</th>
+          <th>Completion</th>
+        </tr>
+        <tr>
+          <td>Mathematics</td>
+          <td><div class="progress"><span style="width: 80%;"></span></div></td>
+        </tr>
+        <tr>
+          <td>Physics</td>
+          <td><div class="progress"><span style="width: 65%;"></span></div></td>
+        </tr>
+        <tr>
+          <td>Computer Science</td>
+          <td><div class="progress"><span style="width: 90%;"></span></div></td>
+        </tr>
+      </table>
+    </section>
+
+    <section class="deadlines">
+      <h2>Upcoming Deadlines</h2>
+      <ul>
+        <li><span class="badge">15 Aug</span> Physics Assignment</li>
+        <li><span class="badge">20 Aug</span> CS Project</li>
+        <li><span class="badge">25 Aug</span> Math Quiz</li>
+      </ul>
+    </section>
+
+    <section class="profile-card">
+      <h2>Student Profile</h2>
+      <p><strong>Name:</strong> John Doe</p>
+      <p><strong>Roll No:</strong> 2023CS01</p>
+      <p><strong>Email:</strong> john@example.com</p>
+      <p><strong>College:</strong> EduTech University</p>
+      <p><strong>Department:</strong> Computer Science</p>
+    </section>
+  </div>
+</body>
+</html>
